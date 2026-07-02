@@ -1,3 +1,5 @@
 _metadata
 
 .DS_Store
+
+rules_*.json

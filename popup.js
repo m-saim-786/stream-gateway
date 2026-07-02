@@ -40,6 +40,13 @@ document.addEventListener("DOMContentLoaded", () => {
         const actionsDiv = document.createElement("div");
         actionsDiv.className = "item-actions";
 
+        const playBtn = document.createElement("button");
+        playBtn.textContent = "Play";
+        playBtn.className = "play-btn";
+        playBtn.addEventListener("click", () => {
+          chrome.tabs.create({ url: `player.html?url=${encodeURIComponent(url)}` });
+        });
+
         const copyBtn = document.createElement("button");
         copyBtn.textContent = "Copy URL";
         copyBtn.addEventListener("click", () => {
@@ -53,6 +60,7 @@ document.addEventListener("DOMContentLoaded", () => {
           });
         });
 
+        actionsDiv.appendChild(playBtn);
         actionsDiv.appendChild(copyBtn);
         li.appendChild(urlDiv);
         li.appendChild(actionsDiv);
