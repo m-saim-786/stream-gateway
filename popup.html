@@ -12,6 +12,25 @@
       background-color: #f8f9fa;
       color: #333;
     }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid #dadce0;
+    }
+    .header-logo {
+      width: 24px;
+      height: 24px;
+      object-fit: contain;
+    }
+    .header-title {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 600;
+      color: #1a73e8;
+    }
     .stats-container {
       display: flex;
       justify-content: space-between;
@@ -120,6 +139,10 @@
   </style>
 </head>
 <body>
+  <div class="header">
+    <img src="icons/icon-32.png" alt="Stream Sniffer Logo" class="header-logo">
+    <h1 class="header-title">Stream Sniffer</h1>
+  </div>
   <div class="stats-container">
     <div class="stat-box">
       <div class="stat-value red" id="blockedCounter">0</div>
